@@ -301,11 +301,6 @@ export function LiquidityBarChart({
       </div>
 
       {/* Real-time Strategy Performance */}
-      <RealTimeStrategyPerformance
-        strategyCalculator={strategyCalculator}
-        setHoveredTooltip={setHoveredTooltip}
-        hoveredTooltip={hoveredTooltip}
-      />
 
       {/* Chart Container */}
       <div className="relative">
@@ -652,32 +647,11 @@ export function LiquidityBarChart({
             <div className="w-3 h-3 bg-[#e67e22] rounded"></div>
             <span className="font-medium text-[#e67e22]">Active USDC</span>
           </div>
-          <div className="flex items-center gap-2">
-            <div className="w-3 h-3 bg-[#298c8c] rounded"></div>
-            <span className="font-medium text-[#298c8c]">
-              SAROS (top portion)
-            </span>
-          </div>
-          <div className="flex items-center gap-2">
-            <div className="w-3 h-3 bg-[#f1a226] rounded"></div>
-            <span className="font-medium text-[#f1a226]">
-              USDC (bottom portion)
-            </span>
-          </div>
+
           <div className="flex items-center gap-2">
             <div className="w-3 h-3 bg-[#c8c8c8] rounded"></div>
             <span className="font-medium text-[#c8c8c8]">Empty</span>
           </div>
-        </div>
-
-        {/* Example stacked bar */}
-        <div className="flex items-center justify-center gap-2 text-xs text-gray-500">
-          <span>Example:</span>
-          <div className="flex h-4 w-16 border border-gray-300 rounded overflow-hidden">
-            <div className="bg-[#298c8c] w-1/3" title="SAROS"></div>
-            <div className="bg-[#f1a226] w-2/3" title="USDC"></div>
-          </div>
-          <span>60% USDC, 40% SAROS</span>
         </div>
       </div>
 
